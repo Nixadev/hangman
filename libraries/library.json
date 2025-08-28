@@ -1,0 +1,31 @@
+{
+    "easy" : {
+        "tries": 6,
+        "word_list": [
+            "python",
+            "java",
+            "kotlin",
+            "javascript"
+        ]
+    },
+    "medium" : {
+        "tries": 8,
+        "word_list": [
+            "hangman",
+            "programming",
+            "developer",
+            "function",
+            "variable"
+        ]
+    },
+    "hard" : {
+        "tries": 10,
+        "word_list": [
+            "asynchronous",
+            "polymorphism",
+            "inheritance",
+            "encapsulation",
+            "abstraction"
+        ]
+    }
+}
